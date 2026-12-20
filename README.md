@@ -77,8 +77,3 @@ Status codes used: `200/201` success · `401` not logged in · `403` not allowed
 - Posts are rendered with `textContent`, so pasted `<script>` tags cannot run (XSS-safe).
 - SQL uses parameterized queries (no SQL injection).
 - The JWT secret is generated on first run and stored in `backend/.secret` (or set the `SECRET_KEY` environment variable).
-
-## Quick test
-1. Sign up the first account (becomes admin) and create a post.
-2. Log out, sign up a second account. It can like the post but has no Delete button on it.
-3. Try `DELETE /api/posts/1` as the second user in `/docs`. It returns **403**.
