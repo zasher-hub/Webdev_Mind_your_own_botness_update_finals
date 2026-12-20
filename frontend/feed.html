@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mind Your Botness - Feed</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>Mind Your Botness Feed</h1>
+<nav>
+<a href="feed.html">Feed</a> |
+<a href="profile.html">Profile</a> |
+<a href="privacy.html">Privacy</a> |
+<a href="about.html">About</a> |
+<a href="#" onclick="logout(); return false;">Logout</a>
+</nav>
+    <textarea id="postText" maxlength="280" rows="3" placeholder="What's on your mind?"></textarea>
+    <br>
+    <button onclick="createPost()">Post</button>
+    <p id="msg" class="msg"></p>
+    <div id="posts"></div>
+
+<hr>
+<p>© 2026 Mind Your Botness</p>
+
+</div>
+<script src="script.js"></script>
+<script>if (requireLogin()) loadPosts();</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mind Your Botness - Profile</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>My Profile</h1>
+<nav>
+<a href="feed.html">Feed</a> |
+<a href="profile.html">Profile</a> |
+<a href="privacy.html">Privacy</a> |
+<a href="about.html">About</a> |
+<a href="#" onclick="logout(); return false;">Logout</a>
+</nav>
+    <p><b>Username:</b> <span id="pUser"></span></p>
+    <p><b>Email:</b> <span id="pEmail"></span></p>
+    <p><b>Role:</b> <span id="pRole"></span></p>
+    <p><b>Privacy Level:</b> Maximum</p>
+    <textarea id="bio" maxlength="160" rows="2" placeholder="Write your bio"></textarea><br>
+    <button onclick="saveBio()">Save Bio</button>
+    <button class="danger" onclick="deleteAccount()">Delete My Account</button>
+    <p id="msg" class="msg"></p>
+    <div id="adminBox" style="display:none">
+        <h2>Admin Panel</h2>
+        <table>
+            <thead><tr><th>Username</th><th>Email</th><th>Role</th><th></th></tr></thead>
+            <tbody id="userRows"></tbody>
+        </table>
+    </div>
+
+<hr>
+<p>© 2026 Mind Your Botness</p>
+
+</div>
+<script src="script.js"></script>
+<script>if (requireLogin()) loadProfile();</script>
+</body>
+</html>
