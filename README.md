@@ -1,4 +1,4 @@
-# Mind Your Botness (Finals: FastAPI version)
+# Mind Your Botness (Finals version)
 
 > Ryan Gosling respects your privacy. AI should too.
 
